@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\bin\Debug\net10.0\Calculate_Total_and_Average.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\bin\Debug\net10.0\Calculate_Total_and_Average.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\bin\Debug\net10.0\Calculate_Total_and_Average.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\bin\Debug\net10.0\Calculate_Total_and_Average.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\bin\Debug\net10.0\Calculate_Total_and_Average.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\Calculate_Total_and_Average.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\Calculate_Total_and_Average.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\Calculate_Total_and_Average.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\Calculate_Total_and_Average.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\Calculate_Total_and_Average.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\Calculate_Total_and_Average.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\refint\Calculate_Total_and_Average.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\Calculate_Total_and_Average.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\Calculate_Total_and_Average.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\Calculate_Total_and_Average\obj\Debug\net10.0\ref\Calculate_Total_and_Average.dll
