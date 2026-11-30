@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\bin\Debug\net10.0\ExceptionHandling.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\bin\Debug\net10.0\ExceptionHandling.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\bin\Debug\net10.0\ExceptionHandling.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\bin\Debug\net10.0\ExceptionHandling.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\bin\Debug\net10.0\ExceptionHandling.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ExceptionHandling.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ExceptionHandling.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ExceptionHandling.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ExceptionHandling.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ExceptionHandling.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ExceptionHandling.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\refint\ExceptionHandling.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ExceptionHandling.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ExceptionHandling.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\ExceptionHandling\obj\Debug\net10.0\ref\ExceptionHandling.dll

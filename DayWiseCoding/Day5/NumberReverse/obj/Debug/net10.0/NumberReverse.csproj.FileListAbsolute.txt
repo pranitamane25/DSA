@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\bin\Debug\net10.0\NumberReverse.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\bin\Debug\net10.0\NumberReverse.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\bin\Debug\net10.0\NumberReverse.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\bin\Debug\net10.0\NumberReverse.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\bin\Debug\net10.0\NumberReverse.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\NumberReverse.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\NumberReverse.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\NumberReverse.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\NumberReverse.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\NumberReverse.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\NumberReverse.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\refint\NumberReverse.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\NumberReverse.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\NumberReverse.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\NumberReverse\obj\Debug\net10.0\ref\NumberReverse.dll

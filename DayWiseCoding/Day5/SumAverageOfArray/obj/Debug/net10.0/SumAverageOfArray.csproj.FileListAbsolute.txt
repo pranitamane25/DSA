@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\bin\Debug\net10.0\SumAverageOfArray.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\bin\Debug\net10.0\SumAverageOfArray.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\bin\Debug\net10.0\SumAverageOfArray.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\bin\Debug\net10.0\SumAverageOfArray.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\bin\Debug\net10.0\SumAverageOfArray.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\SumAverageOfArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\SumAverageOfArray.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\SumAverageOfArray.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\SumAverageOfArray.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\SumAverageOfArray.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\SumAverageOfArray.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\refint\SumAverageOfArray.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\SumAverageOfArray.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\SumAverageOfArray.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day5\SumAverageOfArray\obj\Debug\net10.0\ref\SumAverageOfArray.dll
