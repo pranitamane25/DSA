@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\bin\Debug\net10.0\reversestring.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\bin\Debug\net10.0\reversestring.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\bin\Debug\net10.0\reversestring.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\bin\Debug\net10.0\reversestring.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\bin\Debug\net10.0\reversestring.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\reversestring.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\reversestring.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\reversestring.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\reversestring.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\reversestring.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\reversestring.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\refint\reversestring.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\reversestring.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\reversestring.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\reversestring\obj\Debug\net10.0\ref\reversestring.dll
