@@ -1,5 +1,4 @@
 public class BankAccount{
-
     private double balance;
 
     public double Balance
@@ -36,7 +35,5 @@ public class BankAccount{
             balance-=amount;
             Console.WriteLine("Withdrawl successful");
         }
-    }
-
-  
+    } 
 }
