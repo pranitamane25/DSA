@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\bin\Debug\net10.0\StringPallindrome.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\bin\Debug\net10.0\StringPallindrome.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\bin\Debug\net10.0\StringPallindrome.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\bin\Debug\net10.0\StringPallindrome.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\bin\Debug\net10.0\StringPallindrome.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\StringPallindrome.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\StringPallindrome.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\StringPallindrome.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\StringPallindrome.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\StringPallindrome.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\StringPallindrome.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\refint\StringPallindrome.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\StringPallindrome.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\StringPallindrome.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day6\StringPallindrome\obj\Debug\net10.0\ref\StringPallindrome.dll
