@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\bin\Debug\net10.0\abstractclass.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\bin\Debug\net10.0\abstractclass.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\bin\Debug\net10.0\abstractclass.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\bin\Debug\net10.0\abstractclass.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\bin\Debug\net10.0\abstractclass.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\abstractclass.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\abstractclass.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\abstractclass.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\abstractclass.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\abstractclass.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\abstractclass.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\refint\abstractclass.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\abstractclass.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\abstractclass.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\abstractclass\obj\Debug\net10.0\ref\abstractclass.dll
