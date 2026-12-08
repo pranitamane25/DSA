@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\bin\Debug\net10.0\CharacterFrequency.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\bin\Debug\net10.0\CharacterFrequency.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\bin\Debug\net10.0\CharacterFrequency.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\bin\Debug\net10.0\CharacterFrequency.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\bin\Debug\net10.0\CharacterFrequency.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\CharacterFrequency.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\CharacterFrequency.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\CharacterFrequency.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\CharacterFrequency.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\CharacterFrequency.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\CharacterFrequency.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\refint\CharacterFrequency.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\CharacterFrequency.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\CharacterFrequency.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\CharacterFrequency\obj\Debug\net10.0\ref\CharacterFrequency.dll
