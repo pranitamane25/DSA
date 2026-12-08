@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\bin\Debug\net10.0\DuplicateElements.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\bin\Debug\net10.0\DuplicateElements.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\bin\Debug\net10.0\DuplicateElements.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\bin\Debug\net10.0\DuplicateElements.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\bin\Debug\net10.0\DuplicateElements.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\DuplicateElements.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\DuplicateElements.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\DuplicateElements.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\DuplicateElements.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\DuplicateElements.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\DuplicateElements.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\refint\DuplicateElements.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\DuplicateElements.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\DuplicateElements.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day8\DuplicateElements\obj\Debug\net10.0\ref\DuplicateElements.dll
