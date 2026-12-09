@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\bin\Debug\net10.0\LINQ_Where.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\bin\Debug\net10.0\LINQ_Where.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\bin\Debug\net10.0\LINQ_Where.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\bin\Debug\net10.0\LINQ_Where.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\bin\Debug\net10.0\LINQ_Where.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\LINQ_Where.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\LINQ_Where.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\LINQ_Where.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\LINQ_Where.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\LINQ_Where.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\LINQ_Where.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\refint\LINQ_Where.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\LINQ_Where.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\LINQ_Where.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Where\obj\Debug\net10.0\ref\LINQ_Where.dll
