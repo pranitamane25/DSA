@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\bin\Debug\net10.0\LINQ_Descending.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\bin\Debug\net10.0\LINQ_Descending.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\bin\Debug\net10.0\LINQ_Descending.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\bin\Debug\net10.0\LINQ_Descending.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\bin\Debug\net10.0\LINQ_Descending.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\LINQ_Descending.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\LINQ_Descending.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\LINQ_Descending.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\LINQ_Descending.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\LINQ_Descending.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\LINQ_Descending.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\refint\LINQ_Descending.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\LINQ_Descending.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\LINQ_Descending.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Descending\obj\Debug\net10.0\ref\LINQ_Descending.dll
