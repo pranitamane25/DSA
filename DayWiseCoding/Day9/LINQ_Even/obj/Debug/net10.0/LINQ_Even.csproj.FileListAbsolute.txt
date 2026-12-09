@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\bin\Debug\net10.0\LINQ_Even.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\bin\Debug\net10.0\LINQ_Even.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\bin\Debug\net10.0\LINQ_Even.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\bin\Debug\net10.0\LINQ_Even.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\bin\Debug\net10.0\LINQ_Even.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\LINQ_Even.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\LINQ_Even.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\LINQ_Even.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\LINQ_Even.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\LINQ_Even.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\LINQ_Even.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\refint\LINQ_Even.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\LINQ_Even.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\LINQ_Even.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Even\obj\Debug\net10.0\ref\LINQ_Even.dll
