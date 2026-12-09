@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\bin\Debug\net10.0\FrequencyOfVowel.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\bin\Debug\net10.0\FrequencyOfVowel.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\bin\Debug\net10.0\FrequencyOfVowel.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\bin\Debug\net10.0\FrequencyOfVowel.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\bin\Debug\net10.0\FrequencyOfVowel.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\FrequencyOfVowel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\FrequencyOfVowel.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\FrequencyOfVowel.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\FrequencyOfVowel.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\FrequencyOfVowel.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\FrequencyOfVowel.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\refint\FrequencyOfVowel.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\FrequencyOfVowel.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\FrequencyOfVowel.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\FrequencyOfVowel\obj\Debug\net10.0\ref\FrequencyOfVowel.dll
