@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\bin\Debug\net10.0\LINQ_Square.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\bin\Debug\net10.0\LINQ_Square.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\bin\Debug\net10.0\LINQ_Square.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\bin\Debug\net10.0\LINQ_Square.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\bin\Debug\net10.0\LINQ_Square.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\LINQ_Square.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\LINQ_Square.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\LINQ_Square.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\LINQ_Square.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\LINQ_Square.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\LINQ_Square.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\refint\LINQ_Square.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\LINQ_Square.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\LINQ_Square.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\LINQ_Square\obj\Debug\net10.0\ref\LINQ_Square.dll
