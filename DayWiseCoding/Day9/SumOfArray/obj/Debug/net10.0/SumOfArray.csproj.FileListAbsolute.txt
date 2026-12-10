@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\bin\Debug\net10.0\SumOfArray.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\bin\Debug\net10.0\SumOfArray.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\bin\Debug\net10.0\SumOfArray.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\bin\Debug\net10.0\SumOfArray.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\bin\Debug\net10.0\SumOfArray.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\SumOfArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\SumOfArray.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\SumOfArray.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\SumOfArray.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\SumOfArray.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\SumOfArray.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\refint\SumOfArray.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\SumOfArray.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\SumOfArray.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day9\SumOfArray\obj\Debug\net10.0\ref\SumOfArray.dll
