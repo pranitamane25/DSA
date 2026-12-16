@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\bin\Debug\net10.0\PrimeNumbers.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\bin\Debug\net10.0\PrimeNumbers.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\bin\Debug\net10.0\PrimeNumbers.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\bin\Debug\net10.0\PrimeNumbers.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\bin\Debug\net10.0\PrimeNumbers.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\PrimeNumbers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\PrimeNumbers.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\PrimeNumbers.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\PrimeNumbers.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\PrimeNumbers.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\PrimeNumbers.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\refint\PrimeNumbers.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\PrimeNumbers.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\PrimeNumbers.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\PrimeNumbers\obj\Debug\net10.0\ref\PrimeNumbers.dll
