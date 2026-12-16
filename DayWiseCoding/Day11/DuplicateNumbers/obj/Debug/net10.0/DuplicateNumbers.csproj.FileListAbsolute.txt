@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\bin\Debug\net10.0\DuplicateNumbers.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\bin\Debug\net10.0\DuplicateNumbers.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\bin\Debug\net10.0\DuplicateNumbers.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\bin\Debug\net10.0\DuplicateNumbers.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\bin\Debug\net10.0\DuplicateNumbers.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\DuplicateNumbers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\DuplicateNumbers.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\DuplicateNumbers.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\DuplicateNumbers.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\DuplicateNumbers.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\DuplicateNumbers.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\refint\DuplicateNumbers.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\DuplicateNumbers.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\DuplicateNumbers.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day11\DuplicateNumbers\obj\Debug\net10.0\ref\DuplicateNumbers.dll
