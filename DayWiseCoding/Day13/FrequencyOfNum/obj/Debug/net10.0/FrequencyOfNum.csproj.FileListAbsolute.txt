@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\bin\Debug\net10.0\FrequencyOfNum.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\bin\Debug\net10.0\FrequencyOfNum.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\bin\Debug\net10.0\FrequencyOfNum.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\bin\Debug\net10.0\FrequencyOfNum.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\bin\Debug\net10.0\FrequencyOfNum.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\FrequencyOfNum.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\FrequencyOfNum.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\FrequencyOfNum.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\FrequencyOfNum.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\FrequencyOfNum.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\FrequencyOfNum.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\refint\FrequencyOfNum.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\FrequencyOfNum.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\FrequencyOfNum.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day13\FrequencyOfNum\obj\Debug\net10.0\ref\FrequencyOfNum.dll
