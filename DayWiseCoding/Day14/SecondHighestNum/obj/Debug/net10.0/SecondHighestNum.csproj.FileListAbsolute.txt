@@ -1,0 +1,15 @@
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\bin\Debug\net10.0\SecondHighestNum.exe
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\bin\Debug\net10.0\SecondHighestNum.deps.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\bin\Debug\net10.0\SecondHighestNum.runtimeconfig.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\bin\Debug\net10.0\SecondHighestNum.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\bin\Debug\net10.0\SecondHighestNum.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\SecondHighestNum.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\SecondHighestNum.AssemblyInfoInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\SecondHighestNum.AssemblyInfo.cs
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\SecondHighestNum.csproj.CoreCompileInputs.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\SecondHighestNum.sourcelink.json
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\SecondHighestNum.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\refint\SecondHighestNum.dll
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\SecondHighestNum.pdb
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\SecondHighestNum.genruntimeconfig.cache
+D:\Transflower\TAP\DSA\DayWiseCoding\Day14\SecondHighestNum\obj\Debug\net10.0\ref\SecondHighestNum.dll
